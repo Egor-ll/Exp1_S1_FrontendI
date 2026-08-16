@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta name="description"
+          content="El Amigo, tienda de videojuegos, consolas y accesorios para gamers."/>
+    <title>Tienda de Videojuegos - Frontend I</title>
+</head>
+
+<body>
+<!--  Se que "align" ya no se recomienda utilizar, En esta ocacion solo es por temas de presentacion visual. -->
+<header>
+    <div align="center">
+        <h1 id="top">El Amigo</h1>
+    </div>
+
+    <div align="center">
+        <img src="https://cdn-icons-png.flaticon.com/512/5542/5542421.png"
+             alt="Logotipo de El Amigo , tienda de videojuegos"
+             width="200">
+    </div>
+    <div align="center">
+        <p>
+            Tu tienda de videojuegos, consolas y accesorios favoritos.
+            Encuentra los mejores títulos para disfrutar de tus juegos.
+        </p>
+    </div>
+</header>
+
+<nav aria-label="Navegación principal">
+    <h2>Menú principal</h2>
+    <ul>
+        <li>
+            <a href="index.html" aria-current="page">Inicio</a>
+        </li>
+        <li>
+            <a href="Productos.html">Productos</a>
+        </li>
+        <li>
+            <a href="Categorias.html">Categorias</a>
+        </li>
+        <li>
+            <a href="contacto.html">Contacto</a>
+        </li>
+    </ul>
+</nav>
+
+
+<main id="inicio">
+    <section aria-labelledby="bienvenida">
+
+        <h2 id="bienvenida">Bienvenida</h2>
+        <p>
+            En "El Amigo" encontrarás <strong>videojuegos</strong> para diferentes
+            plataformas, además de <strong>consolas</strong> y <strong>accesorios</strong> para mejorar
+            tu experiencia de juego.
+        </p>
+        <p>
+            Nuestro objetivo es ofrecer productos de calidad y una
+            experiencia sencilla para todos los amantes de los videojuegos.
+        </p>
+
+    </section>
+
+    <section aria-labelledby="categorias">
+        <h2 id="categorias">Categorías</h2>
+        <p>
+            Explora nuestras principales categorías de productos:
+        </p>
+
+        <ul>
+            <li>Videojuegos</li>
+            <li>Consolas</li>
+            <li>Accesorios</li>
+            <li>Tarjeta de regalo</li>
+        </ul>
+
+    </section>
+
+
+    <section id="producto" aria-labelledby="titulo-productos">
+            <h2 id="titulo-productos">Productos destacados</h2>
+        <article>
+                <h2>The Legend of Zelda: Tears of the Kingdom</h2>
+                <figure>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5GW6-EVZcN9ilJVxquL890ravy2187EPN6MTpKkUFZw&s=10"
+                         alt="Portada del videojuego The Legend of Zelda: Tears of the Kingdom"
+                         width="200">
+                    <figcaption>
+                        The Legend of Zelda: Tears of the Kingdom
+                    </figcaption>
+                </figure>
+                <p>
+                    Explora las tierras y los cielos de Hyrule en una nueva aventura
+                    llena de exploración, desafíos y misterios.
+                </p>
+
+                <p>
+                    <strong>Precio:</strong> $49.990
+                </p>
+        </article>
+
+
+        <article>
+                <h2>EA Sports FC</h2>
+                <figure>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwOtZQhGp2dfJ1_Kabe175o7b8mmj2vopVGp2xyr8A2SyHlwHxfftKxUQ&s=10"
+                         alt="Portada del videojuego EA Sports FC"
+                         width="200">
+                    <figcaption>
+                        EA Sports FC
+                    </figcaption>
+                </figure>
+                <p>
+                    Disfruta de una experiencia futbolística con
+                    diferentes equipos, jugadores y modos de juego.
+                </p>
+
+                <p>
+                    <strong>Precio:</strong> $39.990
+                </p>
+
+        </article>
+
+        <article>
+                <h2>Minecraft</h2>
+                <figure>
+                    <img src="https://image.api.playstation.com/vulcan/ap/rnd/202407/0401/670c294ded3baf4fa11068db2ec6758c63f7daeb266a35a1.png?w=440"
+                         alt="Portada del videojuego Minecraft"
+                         width="200">
+                    <figcaption>
+                        Minecraft
+                    </figcaption>
+                </figure>
+                <p>
+                    Construye, explora y sobrevive en un mundo generado
+                    de manera única.
+                </p>
+
+                <p>
+                    <strong>Precio:</strong> $29.990
+                </p>
+        </article>
+    </section>
+</main>
+
+<footer id="contacto">
+
+    <h2>Contacto</h2>
+    <p>
+        EL Amigo - Tienda de Videojuegos
+    </p>
+
+    <p>
+        Dirección: Avenida Siempre Viva 123, Santiago, Chile
+    </p>
+
+    <p>
+        Correo:
+        <a href="mailto:elamigo@gmail.cl">
+            elamigo@gmail.cl
+        </a>
+    </p>
+    <p>
+        Síguenos en nuestras redes sociales:
+    </p>
+    <ul>
+        <li>
+            <a href="#" aria-label="Facebook de GameZone">
+                Facebook
+            </a>
+        </li>
+
+        <li>
+            <a href="#" aria-label="Instagram de GameZone">
+                Instagram
+            </a>
+        </li>
+
+        <li>
+            <a href="#" aria-label="TikTok de GameZone">
+                TikTok
+            </a>
+        </li>
+    </ul>
+    <p>
+        &copy; 2026 ElAmigo. Todos los derechos reservados.
+    </p>
+</footer>
+</body>
+
+</html>
+
+
+
+
+
+
+
